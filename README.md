@@ -6,11 +6,13 @@ Proyecto que demuestra la creación de componentes funcionales en React, el uso 
 * Estructura del Proyecto
 
 
+```
 src/
 ├── App.jsx              # Componente principal que renderiza las tarjetas
 ├── App.css              # Estilos globales y layout responsivo
 ├── Tarjeta.jsx          # Componente de tarjeta reutilizable
 └── main.jsx             # Punto de entrada de la aplicación
+```
 
 
 
