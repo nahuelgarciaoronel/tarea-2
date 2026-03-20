@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #373737 0%, #cdcbcb 100%);
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.titulo {
+  text-align: center;
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.tarjetas-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  align-items: start;
+}
+
+.tarjeta {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  padding: 24px;
+  text-align: center;
+  max-width: 300px;
+ 
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+
+  .titulo {
+    font-size: 2rem;
+    margin-bottom: 30px;
+  }
+  
+  .tarjetas-container {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
