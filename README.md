@@ -20,7 +20,7 @@ src/
 
 1. **Clonar el repositorio**
    
-   git clone <URL-del-repositorio>
+   git clone https://github.com/NahuelGarciaOronel/tarea-2.git
    cd tarea-2
    
    
